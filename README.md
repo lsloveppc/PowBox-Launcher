@@ -150,20 +150,10 @@ A：直接复制程序同目录下的 `launcher_config.json`，放到新电脑�
 
 ---
 
-## 更新日志
-
-### v1.3 正式版（2026-12-02）
-
-- **更名与图库集成**：启动器正式升级为 **PowBox Launcher**（文件夹命名同步为 `PowBox Launcher`），内置并集成 **PowBox v1.0.5** 图片管理器（修复详情大图读取及图片复制到剪贴板兼容问题）。
-- **全新视觉与窗口修复**：采用全新「曜石绯 / 雪砚绯」双主题设计，修复无边框窗口四角黑边假圆角与按钮方角问题；默认尺寸调优为 `1600 × 900` 并为长页面与侧栏补齐滚动适配，支持横向与纵向自由缩小；版本胶囊统一显示在左上角。
-- **工具箱与生态链接**：新增离线 **打码台** 工具与 **图片管理器仓库（PowBox）** 直达入口。
-- **自动更新与稳定性**：升级自动更新校验逻辑（兼容有/无 `.sha256` 校验资产及 `PowBox-Launcher` / `FeiHu-ComfyUI-Launcher` 新老版本包名过渡），修复 `extension-node-map.json` 异常兜底及环境加载效率。
-
----
-
 ## 相关链接
 
-- **启动器项目页**：[lsloveppc/FeiHu-ComfyUI-Launcher](https://github.com/lsloveppc/FeiHu-ComfyUI-Launcher)
+- **启动器项目页**：[PowBox Launcher](https://github.com/lsloveppc/FeiHu-ComfyUI-Launcher)
+- **更新日志与下载**：详见 [GitHub Releases 发布页](https://github.com/lsloveppc/FeiHu-ComfyUI-Launcher/releases)
 - **内置图片管理器（PowBox）**：[lsloveppc/PowBox](https://github.com/lsloveppc/PowBox)
 - **交流群**：`756754216`
 - **作者主页**：[B 站 @Yegou](https://space.bilibili.com/2230608)
