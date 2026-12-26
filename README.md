@@ -1,7 +1,7 @@
 <div align="center">
   <img width="112" height="112" alt="PowBox Launcher Logo" src="docs/logo.png" />
   <h1>PowBox Launcher — 一站式 ComfyUI 启动与维护桌面工具</h1>
-  <p><strong>当前版本：v1.5（正式版）</strong> · 2026-12-25 · <strong>交流群：756754216</strong></p>
+  <p><strong>当前版本：v1.6（正式版）</strong> · 2026-12-26 · <strong>交流群：756754216</strong></p>
 </div>
 
 > 一款面向 ComfyUI（并支持 Forge）的 Windows 一体化启动与维护桌面工具（原绯狐启动器升级版）。  
@@ -67,7 +67,7 @@
 
 ### 第一步：下载与安装
 
-1. 前往本仓库 **[GitHub Releases](https://github.com/lsloveppc/PowBox-Launcher/releases)** 下载最新正式版压缩包 `PowBox-Launcher-v1.5.7z`。
+1. 前往本仓库 **[GitHub Releases](https://github.com/lsloveppc/PowBox-Launcher/releases)** 下载最新正式版压缩包 `PowBox-Launcher-v1.6.7z`。
 2. 使用 **7-Zip / Bandizip / NanaZip** 解压到固定目录（建议放在英文或简洁路径下，目录内结构如下）：
    ```text
    PowBox Launcher/
